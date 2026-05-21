@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Marialeen Martorella, LCSW-R – Professional Mental Health Support</title>
+
+  <meta name="description" content="Learn about Marialeen Martorella, LCSW-R, an experienced mental health professional dedicated to emotional wellness, counseling support, and compassionate therapy services.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    :root{
+      --primary:#7a6cff;
+      --secondary:#00d9ff;
+      --dark:#050816;
+      --light:#dce3ff;
+      --glass:rgba(255,255,255,0.05);
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Manrope',sans-serif;
+      background:var(--dark);
+      color:#ffffff;
+      overflow-x:hidden;
+      line-height:1.8;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    img{
+      width:100%;
+      display:block;
+    }
+
+    .container{
+      width:90%;
+      max-width:1320px;
+      margin:auto;
+    }
+
+    /* HERO */
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      position:relative;
+      overflow:hidden;
+      background:
+      linear-gradient(rgba(5,8,22,0.88),rgba(5,8,22,0.95)),
+      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop') center/cover;
+    }
+
+    .hero::before{
+      content:'';
+      position:absolute;
+      width:760px;
+      height:760px;
+      background:var(--primary);
+      border-radius:50%;
+      filter:blur(240px);
+      opacity:.18;
+      top:-280px;
+      left:-180px;
+    }
+
+    .hero::after{
+      content:'';
+      position:absolute;
+      width:520px;
+      height:520px;
+      background:var(--secondary);
+      border-radius:50%;
+      filter:blur(180px);
+      opacity:.14;
+      bottom:-140px;
+      right:-120px;
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      max-width:780px;
+    }
+
+    .hero-tag{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:12px 24px;
+      border-radius:60px;
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.1);
+      backdrop-filter:blur(12px);
+      margin-bottom:28px;
+      font-size:14px;
+      letter-spacing:.6px;
+    }
+
+    .hero h1{
+      font-size:82px;
+      line-height:1.04;
+      margin-bottom:28px;
+      font-weight:800;
+    }
+
+    .hero h1 span{
+      background:linear-gradient(90deg,var(--primary),var(--secondary));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .hero p{
+      color:var(--light);
+      font-size:20px;
+      margin-bottom:44px;
+      max-width:720px;
+    }
+
+    .hero-btns{
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:18px 38px;
+      border-radius:18px;
+      font-weight:700;
+      transition:.4s ease;
+      display:inline-block;
+      font-size:16px;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg,var(--primary),var(--secondary));
+      color:#fff;
+      box-shadow:0 18px 45px rgba(122,108,255,0.35);
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-6px);
+    }
+
+    .btn-secondary{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      color:#fff;
+      backdrop-filter:blur(12px);
+    }
+
+    .btn-secondary:hover{
+      background:rgba(255,255,255,0.1);
+    }
+
+    /* SECTION */
+
+    section{
+      padding:110px 0;
+      position:relative;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:75px;
+    }
+
+    .section-title h2{
+      font-size:58px;
+      margin-bottom:18px;
+      font-weight:800;
+    }
+
+    .section-title p{
+      max-width:860px;
+      margin:auto;
+      color:#cfd7f3;
+      font-size:17px;
+    }
+
+    /* GLASS */
+
+    .glass{
+      background:var(--glass);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:34px;
+      backdrop-filter:blur(16px);
+      transition:.4s ease;
+    }
+
+    .glass:hover{
+      transform:translateY(-10px);
+      border-color:var(--primary);
+    }
+
+    /* ABOUT */
+
+    .about-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:50px;
+      align-items:center;
+    }
+
+    .about-image img{
+      border-radius:34px;
+      box-shadow:0 35px 70px rgba(0,0,0,0.45);
+    }
+
+    .about-content h3{
+      font-size:46px;
+      margin-bottom:22px;
+    }
+
+    .about-content p{
+      color:#d7def5;
+      margin-bottom:18px;
+    }
+
+    .highlight-link{
+      color:#69e8ff;
+      font-weight:700;
+    }
+
+    /* FEATURES */
+
+    .features-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:28px;
+    }
+
+    .feature-card{
+      padding:38px;
+    }
+
+    .feature-icon{
+      width:88px;
+      height:88px;
+      border-radius:24px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:34px;
+      background:linear-gradient(135deg,var(--primary),var(--secondary));
+      margin-bottom:24px;
+      box-shadow:0 16px 35px rgba(122,108,255,0.35);
+    }
+
+    .feature-card h3{
+      font-size:27px;
+      margin-bottom:14px;
+    }
+
+    .feature-card p{
+      color:#d5dbf2;
+    }
+
+    /* BENEFITS */
+
+    .benefits-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:26px;
+    }
+
+    .benefit-card{
+      padding:36px;
+    }
+
+    .benefit-card ul{
+      list-style:none;
+    }
+
+    .benefit-card ul li{
+      padding:14px 0;
+      border-bottom:1px solid rgba(255,255,255,0.08);
+      color:#d7def3;
+    }
+
+    /* CTA */
+
+    .cta-box{
+      padding:100px 50px;
+      border-radius:42px;
+      text-align:center;
+      background:
+      linear-gradient(135deg,
+      rgba(122,108,255,0.16),
+      rgba(0,217,255,0.12));
+      border:1px solid rgba(255,255,255,0.08);
+      backdrop-filter:blur(18px);
+    }
+
+    .cta-box h2{
+      font-size:62px;
+      margin-bottom:20px;
+    }
+
+    .cta-box p{
+      max-width:860px;
+      margin:auto auto 42px;
+      color:#d7def3;
+      font-size:18px;
+    }
+
+    footer{
+      padding:42px 0;
+      text-align:center;
+      border-top:1px solid rgba(255,255,255,0.08);
+      color:#c7cfe8;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:54px;
+      }
+
+      .section-title h2{
+        font-size:42px;
+      }
+
+      .cta-box h2{
+        font-size:44px;
+      }
+
+      .hero-btns{
+        flex-direction:column;
+      }
+
+      .btn{
+        width:100%;
+        text-align:center;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="hero-content">
+
+        <div class="hero-tag">
+          💙 Professional Mental Health Support
+        </div>
+
+        <h1>
+          Compassionate Care With
+          <span>Marialeen Martorella</span>
+        </h1>
+
+        <p>
+          Marialeen Martorella, LCSW-R represents a compassionate and professional approach to mental health support, emotional wellness, therapeutic guidance, and long-term personal growth.
+        </p>
+
+        <div class="hero-btns">
+
+          <a href="https://marialeenmartorella.com/" class="btn btn-primary" target="_blank">
+            Marialeen Martorella, LCSW-R
+          </a>
+
+          <a href="#" class="btn btn-secondary" target="_blank">
+            Explore Professional Services
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Professional Background</h2>
+
+        <p>
+          Mental health professionals play an important role in supporting emotional well-being, personal development, and healthier long-term emotional balance.
+        </p>
+
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2070&auto=format&fit=crop" alt="Mental Health Professional">
+        </div>
+
+        <div class="about-content">
+
+          <h3>Experienced Mental Health Professional</h3>
+
+          <p>
+            <a href="https://marialeenmartorella.com/" class="highlight-link" target="_blank">
+              Marialeen Martorella, LCSW-R
+            </a>
+            is recognized for professional dedication, therapeutic expertise, and compassionate counseling support designed to help individuals navigate emotional and psychological challenges.
+          </p>
+
+          <p>
+            Licensed Clinical Social Workers provide structured therapeutic guidance focused on emotional resilience, healthier coping strategies, stress management, and personal growth.
+          </p>
+
+          <p>
+            The growing importance of mental health awareness continues highlighting the value of experienced therapists who provide supportive and personalized counseling environments.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Importance of Professional Counseling</h2>
+
+        <p>
+          Modern therapy and counseling services help individuals improve emotional understanding, communication skills, resilience, and long-term mental wellness.
+        </p>
+
+      </div>
+
+      <div class="features-grid">
+
+        <div class="glass feature-card">
+
+          <div class="feature-icon">💬</div>
+
+          <h3>Emotional Support</h3>
+
+          <p>
+            Professional counseling creates supportive environments where individuals can discuss concerns openly and comfortably.
+          </p>
+
+        </div>
+
+        <div class="glass feature-card">
+
+          <div class="feature-icon">🧠</div>
+
+          <h3>Mental Wellness</h3>
+
+          <p>
+            Therapy helps individuals strengthen emotional awareness and improve healthier coping strategies.
+          </p>
+
+        </div>
+
+        <div class="glass feature-card">
+
+          <div class="feature-icon">🌱</div>
+
+          <h3>Personal Growth</h3>
+
+          <p>
+            Structured therapeutic guidance encourages self-understanding, resilience, and emotional development.
+          </p>
+
+        </div>
+
+        <div class="glass feature-card">
+
+          <div class="feature-icon">🤝</div>
+
+          <h3>Relationship Support</h3>
+
+          <p>
+            Counseling services often help improve communication skills and strengthen healthier relationships.
+          </p>
+
+        </div>
+
+        <div class="glass feature-card">
+
+          <div class="feature-icon">⚖️</div>
+
+          <h3>Stress Management</h3>
+
+          <p>
+            Mental health professionals help individuals manage stress, anxiety, and emotional pressure more effectively.
+          </p>
+
+        </div>
+
+        <div class="glass feature-card">
+
+          <div class="feature-icon">✨</div>
+
+          <h3>Long-Term Wellness</h3>
+
+          <p>
+            Therapy contributes to healthier emotional balance, improved confidence, and better quality of life.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BENEFITS -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>Benefits of Mental Health Support</h2>
+
+        <p>
+          Professional counseling services continue helping individuals build emotional resilience and healthier daily coping strategies.
+        </p>
+
+      </div>
+
+      <div class="benefits-grid">
+
+        <div class="glass benefit-card">
+          <ul>
+            <li>Improve emotional awareness</li>
+            <li>Develop healthier coping mechanisms</li>
+            <li>Strengthen communication skills</li>
+            <li>Increase emotional resilience</li>
+          </ul>
+        </div>
+
+        <div class="glass benefit-card">
+          <ul>
+            <li>Support stress management</li>
+            <li>Improve self-confidence</li>
+            <li>Strengthen personal relationships</li>
+            <li>Encourage healthier perspectives</li>
+          </ul>
+        </div>
+
+        <div class="glass benefit-card">
+          <ul>
+            <li>Promote emotional balance</li>
+            <li>Improve self-understanding</li>
+            <li>Support long-term wellness</li>
+            <li>Encourage personal development</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="cta-box">
+
+        <h2>Supporting Emotional Wellness & Growth</h2>
+
+        <p>
+          Professional counseling continues playing an essential role in helping individuals improve emotional resilience, strengthen personal growth, and navigate life’s challenges with healthier perspectives and structured support.
+        </p>
+
+        <div class="hero-btns" style="justify-content:center;">
+
+          <a href="https://marialeenmartorella.com/" class="btn btn-primary" target="_blank">
+            Visit Marialeen Martorella, LCSW-R
+          </a>
+
+          <a href="#" class="btn btn-secondary" target="_blank">
+            Explore Mental Wellness
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Professional Mental Health Support. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
